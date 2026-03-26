@@ -1,0 +1,8 @@
+::Sovereign::Fabric::WorkspaceDNA::v1
+Id = "00SDLC/OlympusOrchestrate"
+Kind = "Laboratory"
+Mandate = "Fleet Build & Procurement Orchestration"
+Hierarchy = ["00000-90000", "C0100-C0990"]
+Owner = "Antigravity"
+Coordination = "00-Core"
+Version = "1.0.0"
